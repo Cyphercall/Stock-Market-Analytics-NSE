@@ -169,24 +169,17 @@ pip install -r requirements.txt
 
 ## 📊 Dashboard Preview
 
-Add screenshots of your running application in this section.
 
-Once you capture a screenshot, save it inside a folder named `screenshots`.
+### DASHBOARD
+![Stock Market Analytics Dashboard](screenshots/smdashboard1.png)
 
-Example:
+![Stock Market Analytics Dashboard](screenshots/smdashboard2.png)
 
-```text
-screenshots/
-    dashboard.png
-```
+![Stock Market Analytics Dashboard](screenshots/smdashboard3.png)
+ 
+![Stock Market Analytics Dashboard](screenshots/smdashboard4.png)
 
-Then display it in this README using:
 
-```markdown
-![Stock Market Analytics Dashboard](screenshots/dashboard.png)
-```
-
----
 
 ## 🧮 Analytical Calculations
 
